@@ -237,6 +237,8 @@ TEMPLATE = r"""<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BCTC VN30</title>
 <meta name="description" content="Báo cáo tài chính 30 mã VN30: lấy trực tiếp từ web công ty, so sánh quý này với cùng kỳ năm trước trong cùng 1 BCTC, chấm điểm thang 10.">
+<meta name="author" content="Nguyễn Việt Nhật">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"BCTC VN30","url":"https://vietnhat-1305.github.io/bctc-vn30/","author":{"@type":"Person","name":"Nguyễn Việt Nhật","alternateName":["Nguyen Viet Nhat","Viet-Nhat Nguyen"],"jobTitle":"Co-founder & CIO","worksFor":{"@type":"Organization","name":"Wealbee","url":"https://wealbee.com"},"affiliation":{"@type":"CollegeOrUniversity","name":"Hanoi School of Business and Management (HSB), Vietnam National University, Hanoi"},"url":"https://github.com/VietNhat-1305","sameAs":["https://www.linkedin.com/in/nguyen-viet-nhat","https://github.com/VietNhat-1305"]}}</script>
 <style>
 :root {
   color-scheme: light;
@@ -400,6 +402,7 @@ ol.flow { padding-left: 20px; display: grid; gap: 6px; }
   border: 1px solid var(--ring); background: var(--surface); color: var(--ink); }
 .td .rel button:hover { background: var(--surface-2); }
 footer { margin-top: 36px; color: var(--muted); font-size: 12.5px; border-top: 1px solid var(--line); padding-top: 12px; }
+footer .author { margin: 8px 0 0; }
 @media (max-width: 560px) { .f input[type=search] { width: 100%; } .f { flex: 1 1 140px; } h1 { font-size: 19px; } }
 </style>
 </head>
@@ -526,7 +529,10 @@ footer { margin-top: 36px; color: var(--muted); font-size: 12.5px; border-top: 1
       Số liệu do AI đọc từ BCTC có thể sai; thẻ có cảnh báo thì mở BCTC gốc để đối chiếu.</p>
   </section>
 
-  <footer id="footer"></footer>
+  <footer>
+    <div id="footer"></div>
+    <p class="author">Tác giả: <a href="https://www.linkedin.com/in/nguyen-viet-nhat" rel="author">Nguyễn Việt Nhật</a> – Co-founder &amp; CIO, <a href="https://wealbee.com">Wealbee</a> · <a href="https://github.com/VietNhat-1305">GitHub</a></p>
+  </footer>
 </div>
 
 <script type="application/json" id="data">__DATA__</script>
