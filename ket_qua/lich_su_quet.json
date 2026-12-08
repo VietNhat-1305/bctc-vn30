@@ -4317,5 +4317,31 @@
   "ket_thuc": "2026-12-08T18:07:10",
   "thoi_gian_s": 63.0,
   "trang_thai": "không có BCTC mới"
+ },
+ {
+  "id": "20261209-000111",
+  "khung": "00:00",
+  "bat_dau": "2026-12-09T00:01:11",
+  "so_web": 30,
+  "ky_quet": "Q2/2026",
+  "giai_doan": {
+   "kham_pha_tai": 121.5,
+   "tim_can_trich": 0.1
+  },
+  "loi": [],
+  "web_doc_duoc": 29,
+  "web_loi": [
+   "MBB"
+  ],
+  "du_phong_cafef": [
+   "MBB"
+  ],
+  "bctc_moi": [],
+  "bo_qua_bai_cu": 24,
+  "loi_tai": 7,
+  "can_trich": [],
+  "ket_thuc": "2026-12-09T00:06:36",
+  "thoi_gian_s": 121.7,
+  "trang_thai": "không có BCTC mới"
  }
 ]
