@@ -1,5 +1,5 @@
 {
- "luc": "2026-11-07T12:45:23",
+ "luc": "2026-12-31T07:42:21",
  "nguon": "Vietcap IQ (iq.vietcap.com.vn)",
  "ma": {
   "ACB": {
@@ -7560,8 +7560,8 @@
    "ky": "31/12/2025",
    "chi_tieu": "Tổng tài sản",
    "so_minh": 2442279.166,
-   "so_nguon": 2442279.166,
-   "chenh_lech_pct": 0.0,
+   "so_nguon": 2442324.081,
+   "chenh_lech_pct": -0.0,
    "ket_luan": "Khớp",
    "bctc": "Q2/2026"
   },
@@ -7580,8 +7580,8 @@
    "ky": "31/12/2025",
    "chi_tieu": "Nợ phải trả",
    "so_minh": 2217720.44,
-   "so_nguon": 2217720.44,
-   "chenh_lech_pct": 0.0,
+   "so_nguon": 2217736.331,
+   "chenh_lech_pct": -0.0,
    "ket_luan": "Khớp",
    "bctc": "Q2/2026"
   },
@@ -7600,8 +7600,8 @@
    "ky": "31/12/2025",
    "chi_tieu": "Vốn chủ sở hữu",
    "so_minh": 224558.726,
-   "so_nguon": 224558.726,
-   "chenh_lech_pct": 0.0,
+   "so_nguon": 224587.75,
+   "chenh_lech_pct": -0.01,
    "ket_luan": "Khớp",
    "bctc": "Q2/2026"
   },
